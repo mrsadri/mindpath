@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mood Analytics – MindPath">
+  <title>Mood – MindPath</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>MindPath</h1>
+      <a href="crisis.html" class="btn-crisis">Crisis / Help</a>
+    </header>
+
+    <main class="mood-view">
+      <h2 class="greeting" style="margin-bottom: var(--space-lg);">Weekly Mood Analysis</h2>
+
+      <article class="card mood-graph-card">
+        <h3 class="card-title">Last 7 Days</h3>
+        <div class="mood-graph">
+          <div class="mood-bar" style="height: 65%;" aria-hidden="true"></div>
+          <div class="mood-bar" style="height: 45%;" aria-hidden="true"></div>
+          <div class="mood-bar" style="height: 80%;" aria-hidden="true"></div>
+          <div class="mood-bar" style="height: 55%;" aria-hidden="true"></div>
+          <div class="mood-bar" style="height: 90%;" aria-hidden="true"></div>
+          <div class="mood-bar" style="height: 70%;" aria-hidden="true"></div>
+          <div class="mood-bar" style="height: 75%;" aria-hidden="true"></div>
+        </div>
+        <div class="mood-days">
+          <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+        </div>
+      </article>
+
+      <div class="insight-card">
+        <strong>Insight:</strong> You felt best on Tuesday after your run. Exercise seems to have a positive impact on your mood.
+      </div>
+
+      <article class="card">
+        <h3 class="card-title">Lifestyle Factors</h3>
+        <div class="lifestyle-tags">
+          <span class="lifestyle-tag">Sleep</span>
+          <span class="lifestyle-tag">Social</span>
+          <span class="lifestyle-tag">Exercise</span>
+          <span class="lifestyle-tag">Meditation</span>
+        </div>
+        <p style="margin-top: var(--space-md); font-size: 0.9rem; color: var(--text-secondary);">
+          Track these to see how they correlate with your mood over time.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3 class="card-title">Today's Check-in</h3>
+        <p style="margin: 0 0 var(--space-md); font-size: 0.9rem;">How are you feeling right now?</p>
+        <div class="mood-emoji-scale">
+          <span class="mood-emoji">😊</span>
+          <span class="mood-emoji">🙂</span>
+          <span class="mood-emoji">😐</span>
+          <span class="mood-emoji">😔</span>
+          <span class="mood-emoji">😟</span>
+        </div>
+        <input type="range" class="mood-slider" min="0" max="4" value="2" aria-label="Mood scale">
+      </article>
+    </main>
+
+    <nav class="app-nav">
+      <a href="index.html">
+        <span aria-hidden="true">🏠</span>
+        Home
+      </a>
+      <a href="chat.html">
+        <span aria-hidden="true">💬</span>
+        Chat
+      </a>
+      <a href="tasks.html">
+        <span aria-hidden="true">✓</span>
+        Tasks
+      </a>
+      <a href="mood.html" class="active">
+        <span aria-hidden="true">📊</span>
+        Mood
+      </a>
+      <a href="profile.html">
+        <span aria-hidden="true">👤</span>
+        Profile
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

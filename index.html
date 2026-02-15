@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MindPath – AI Therapy Companion & Management App. Your digital sanctuary for mental wellness.">
+  <title>MindPath – AI Therapy Companion</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="app-header">
+      <h1>MindPath</h1>
+      <a href="crisis.html" class="btn-crisis">Crisis / Help</a>
+    </header>
+
+    <!-- Dashboard View -->
+    <main id="view-dashboard" class="app-view">
+      <section class="dashboard">
+        <h2 class="greeting">Good morning, <span>Alex</span></h2>
+
+        <!-- Mood Check-in Card -->
+        <article class="card">
+          <h3 class="card-title">Daily Mood Check-in</h3>
+          <div class="mood-emoji-scale">
+            <span class="mood-emoji" title="Great">😊</span>
+            <span class="mood-emoji" title="Good">🙂</span>
+            <span class="mood-emoji" title="Okay">😐</span>
+            <span class="mood-emoji" title="Low">😔</span>
+            <span class="mood-emoji" title="Distress">😟</span>
+          </div>
+          <input type="range" class="mood-slider" min="0" max="4" value="1" aria-label="Mood scale from great to distress">
+        </article>
+
+        <!-- Next Session Card -->
+        <article class="card">
+          <h3 class="card-title">Next Session</h3>
+          <div class="next-session">
+            <div class="therapist-avatar">Dr</div>
+            <div class="session-info">
+              <h3>Dr. Sarah Chen</h3>
+              <p>Mon, Feb 17 at 2:00 PM</p>
+              <a href="#" class="btn-join">Join</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Today's Focus -->
+        <article class="card">
+          <h3 class="card-title">Today's Focus</h3>
+          <div class="today-focus">
+            <div class="progress-ring-wrap">
+              <svg class="progress-ring" width="80" height="80">
+                <circle class="progress-ring-bg" cx="40" cy="40" r="36"/>
+                <circle class="progress-ring-fill" cx="40" cy="40" r="36"/>
+              </svg>
+              <span class="progress-ring-value">3/5</span>
+            </div>
+            <div class="today-focus-text">
+              <p><strong>3 of 5</strong> tasks completed</p>
+              <p>You're doing great! Keep it up.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- AI Companion -->
+        <a href="chat.html" class="card ai-companion-card">
+          <div>
+            <h3>Chat with MindPath</h3>
+            <p>I'm here whenever you need support</p>
+          </div>
+          <div class="ai-companion-icon">🎙️</div>
+        </a>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="app-nav">
+      <a href="index.html" class="active">
+        <span aria-hidden="true">🏠</span>
+        Home
+      </a>
+      <a href="chat.html">
+        <span aria-hidden="true">💬</span>
+        Chat
+      </a>
+      <a href="tasks.html">
+        <span aria-hidden="true">✓</span>
+        Tasks
+      </a>
+      <a href="mood.html">
+        <span aria-hidden="true">📊</span>
+        Mood
+      </a>
+      <a href="profile.html">
+        <span aria-hidden="true">👤</span>
+        Profile
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

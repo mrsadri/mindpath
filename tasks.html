@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tasks & Homework – MindPath">
+  <title>Tasks – MindPath</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>MindPath</h1>
+      <a href="crisis.html" class="btn-crisis">Crisis / Help</a>
+    </header>
+
+    <main class="tasks-view">
+      <div class="tasks-header">
+        <h2>My Tasks</h2>
+        <span class="streak-badge">🔥 Streak: 5 Days</span>
+      </div>
+
+      <div class="task-tab-wrapper">
+        <div class="task-tabs">
+          <a href="#task-todo">To Do</a>
+          <a href="#task-progress">In Progress</a>
+          <a href="#task-done">Completed</a>
+        </div>
+
+        <!-- Hidden anchors for :target tab switching -->
+        <span id="task-todo" class="tab-anchor" tabindex="-1"></span>
+        <span id="task-progress" class="tab-anchor" tabindex="-1"></span>
+        <span id="task-done" class="tab-anchor" tabindex="-1"></span>
+
+        <!-- To Do Panel -->
+        <div class="task-panel todo">
+          <div class="task-card">
+            <input type="checkbox" id="t1" aria-label="Mark complete">
+            <div class="task-card-content">
+              <h4>Read Chapter 4 of workbook</h4>
+              <span class="task-tag content">Content</span>
+            </div>
+          </div>
+          <div class="task-card">
+            <input type="checkbox" id="t2" aria-label="Mark complete">
+            <div class="task-card-content">
+              <h4>Breathing exercise – 5 min</h4>
+              <span class="task-tag behavioral">Behavioral</span>
+            </div>
+          </div>
+          <div class="task-card">
+            <input type="checkbox" id="t3" aria-label="Mark complete">
+            <div class="task-card-content">
+              <h4>Write 3 things you're grateful for</h4>
+              <span class="task-tag content">Event Logging</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- In Progress Panel -->
+        <div class="task-panel progress">
+          <div class="task-card">
+            <input type="checkbox" id="t4" checked aria-label="Mark complete">
+            <div class="task-card-content">
+              <h4>Listen to mindfulness podcast</h4>
+              <span class="task-tag content">Content</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Completed Panel -->
+        <div class="task-panel done">
+          <div class="task-card done">
+            <input type="checkbox" id="t5" checked aria-label="Completed">
+            <div class="task-card-content">
+              <h4>Morning journal entry</h4>
+              <span class="task-tag needs-review">Needs Review</span>
+            </div>
+          </div>
+          <div class="task-card done">
+            <input type="checkbox" id="t6" checked aria-label="Completed">
+            <div class="task-card-content">
+              <h4>Drink 8 glasses of water</h4>
+              <span class="task-tag behavioral">Behavioral</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="btn-add-task">+ Add Task</button>
+    </main>
+
+    <nav class="app-nav">
+      <a href="index.html">
+        <span aria-hidden="true">🏠</span>
+        Home
+      </a>
+      <a href="chat.html">
+        <span aria-hidden="true">💬</span>
+        Chat
+      </a>
+      <a href="tasks.html" class="active">
+        <span aria-hidden="true">✓</span>
+        Tasks
+      </a>
+      <a href="mood.html">
+        <span aria-hidden="true">📊</span>
+        Mood
+      </a>
+      <a href="profile.html">
+        <span aria-hidden="true">👤</span>
+        Profile
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

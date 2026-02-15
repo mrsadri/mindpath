@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chat with MindPath AI – Your therapy companion">
+  <title>Chat – MindPath</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>MindPath</h1>
+      <a href="crisis.html" class="btn-crisis">Crisis / Help</a>
+    </header>
+
+    <main class="chat-view">
+      <div class="chat-header">
+        <h2 style="margin:0; font-size:1rem;">Chat with MindPath</h2>
+      </div>
+
+      <div class="chat-messages">
+        <div class="chat-bubble ai">
+          <p>Hi Alex! How are you feeling today? I'm here to help you stay on track with your wellness goals.</p>
+          <span class="time">10:32 AM</span>
+        </div>
+
+        <div class="chat-bubble user">
+          <p>I've been a bit stressed. Not sure where to start.</p>
+          <span class="time">10:33 AM</span>
+        </div>
+
+        <div class="chat-bubble ai">
+          <p>That's okay. Let's take it one step at a time. Would you like to do a quick mood check, or shall we look at your tasks for today?</p>
+          <span class="time">10:33 AM</span>
+        </div>
+
+        <!-- Voice analysis indicator -->
+        <div class="waveform" aria-label="Analyzing voice">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="chat-bubble ai">
+          <p>I notice you might be feeling a bit down. Would you like to try a 2-minute breathing exercise? It can help.</p>
+          <span class="time">10:34 AM</span>
+        </div>
+      </div>
+
+      <div class="chat-input-area">
+        <div class="chat-input-wrap">
+          <input type="text" placeholder="Type a message..." aria-label="Chat message">
+          <button type="button" class="btn-icon secondary" aria-label="Attach file">
+            📎
+          </button>
+          <button type="button" class="btn-icon" aria-label="Voice input">
+            🎙️
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <nav class="app-nav">
+      <a href="index.html">
+        <span aria-hidden="true">🏠</span>
+        Home
+      </a>
+      <a href="chat.html" class="active">
+        <span aria-hidden="true">💬</span>
+        Chat
+      </a>
+      <a href="tasks.html">
+        <span aria-hidden="true">✓</span>
+        Tasks
+      </a>
+      <a href="mood.html">
+        <span aria-hidden="true">📊</span>
+        Mood
+      </a>
+      <a href="profile.html">
+        <span aria-hidden="true">👤</span>
+        Profile
+      </a>
+    </nav>
+  </div>
+</body>
+</html>
